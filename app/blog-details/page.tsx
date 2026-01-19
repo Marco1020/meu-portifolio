@@ -50,7 +50,7 @@ export default function BlogDetails() {
                                             <p className="text-300">Implement strong security measures to protect user data. Use encryption, secure authentication methods, and regular security audits to safeguard sensitive information.</p>
                                             <h5 className="fs-5 fw-medium">Transparent Policies</h5>
                                             <p className="text-300">Be transparent about your data collection and usage policies. Provide users with clear information about how their data is used and give them control over their privacy settings.</p>
-                                            <h5 className="fs-5 fw-medium">Regular Updates</h5>
+                          1                  <h5 className="fs-5 fw-medium">Regular Updates</h5>
                                             <p className="text-300">Keep your app updated with the latest security patches and improvements. Regular updates not only enhance security but also show users that you are actively maintaining and improving the app.</p>
                                             <div className="border-linear-3 rounded-4 p-lg-6 p-md-4 p-3 mt-6">
                                                 <h4>Conclusion</h4>

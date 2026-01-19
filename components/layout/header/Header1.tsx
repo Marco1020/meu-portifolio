@@ -15,7 +15,7 @@ export default function Header1({ scroll, isMobileMenu, handleMobileMenu, isOffC
                     <div className="container py-3 px-0">
                         <Link className="navbar-brand d-flex main-logo align-items-center ms-lg-0 ms-md-5 ms-3" href="/">
                             <img src="/assets/imgs/template/favicon.svg" alt="infinia" />
-                            <span className="fs-4 ms-2">william.design</span>
+                            <span className="fs-4 ms-2">Marco.Gustavo</span>
                         </Link>
                         <div className="d-none d-lg-flex">
                             <div className="collapse navbar-collapse" id="navbarSupportedContent">
@@ -24,16 +24,13 @@ export default function Header1({ scroll, isMobileMenu, handleMobileMenu, isOffC
                         </div>
                         <div className="navbar-social d-flex align-items-center pe-5 pe-lg-0 me-5 me-lg-0">
                             <div className="d-md-flex d-none gap-3">
-                                <Link href="/http://facebook.com">
+                                <Link href="/http://https://www.facebook.com/profile.php?id=100075490218846">
                                     <i className="ri-facebook-circle-fill fs-18" />
                                 </Link>
-                                <Link href="/http://twitter.com">
-                                    <i className="ri-twitter-x-fill fs-18" />
-                                </Link>
-                                <Link href="/http://linkedin.com">
+                                <Link href="https://www.linkedin.com/in/marco-gustavo-a1077330a/">
                                     <i className="ri-linkedin-fill fs-18" />
                                 </Link>
-                                <Link href="/http://github.com">
+                                <Link href="https://github.com/Marco1020">
                                     <i className="ri-github-fill fs-18" />
                                 </Link>
                             </div>
